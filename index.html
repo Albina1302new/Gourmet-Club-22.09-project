@@ -21,13 +21,8 @@
             <li><a href="#OmOs">Om Os</a></li>
             <li><a href="#Contact">Contact</a></li>
           </ul>
-          <div class="burger-btn">
-            <div class="bar"></div>
-            <div class="bar"></div>
-            <div class="bar"></div>
-            <div class="bar"></div>
-          </div>
         </nav>
+
         <div class="header-content container">
           <h1>
             Gourmet Club <br />
@@ -38,7 +33,7 @@
             et stilfuldt lokale til særlige øjeblikke
           </p>
           <div class="button-row">
-            <a href="#Menu" class="btn"> Menu</a>
+            <a href="./doc/menu.html" class="btn"> Menu</a>
             <a href="#Contact" class="btn">Book Bord</a>
           </div>
         </div>
@@ -64,7 +59,7 @@
             garanterer vi, at du får en god oplevelse med fuld valuta for
             pengene.
           </p>
-          <a href="#Menu" class="btn"> Se Menu</a>
+          <a href="./doc/menu.html" class="btn"> Se Menu</a>
         </div>
       </section>
       <section id="VinKort" class="VinKort-section">
@@ -77,7 +72,7 @@
             Vi kan tilbyde et stort udvalg af fantastiske vine fra Otto Suenson
             som gennem en lang årrække har været vores trofaste vinleverandør.
           </p>
-          <a href="#VinKort" class="btn">Se Vin Kort</a>
+          <a href="./doc/vin.html" class="btn">Se Vin Kort</a>
         </div>
         <div class="Vin-right">
           <img src="image/vinbgmg-2.jpg" alt="vin flasker" />
@@ -142,12 +137,12 @@
         <div class="gallery-row">
           <img src="./image/Rectangle25.jpg" alt="Dish 1" />
           <img src="./image/Rectangle26.jpg" alt="Dish 2" />
-          <img src="./image/Rectangle27.jpg" alt="Dish 3" />
+          <img src="./image/rectangle-27.jpg" alt="Dish 3" />
         </div>
         <div class="gallery-row">
           <img src="./image//Rectangle28.jpg" alt="Wine" />
           <img src="./image/Rectangle29.jpg" alt="Steak" />
-          <img src="./image//Rectangle30.jpg" alt="Salad" />
+          <img src="./image/rectangle-30.jpg" alt="Salad" />
         </div>
       </section>
 
@@ -159,24 +154,5 @@
         <span>tlf.: +45 86 67 50 55</span>
       </footer>
     </main>
-    <script>
-      const hamburger = document.querySelector(".burger-btn");
-      const navUL = document.querySelector(".nav-list");
-      const bars = document.querySelectorAll(".bar");
-
-      hamburger.addEventListener("click", () => {
-        navUL.classList.toggle("show");
-        bars.forEach((element) => {
-          element.classList.toggle("active");
-        });
-      });
-
-      navUL.addEventListener("click", () => {
-        navUL.classList.remove("show");
-        bars.forEach((element) => {
-          element.classList.remove("active");
-        });
-      });
-    </script>
   </body>
 </html>
